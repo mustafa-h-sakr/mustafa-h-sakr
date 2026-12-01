@@ -1,14 +1,18 @@
 # 👋 Hello, I'm Mustafa Hamdy! <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30">
 
-### Cybersecurity Student | Penetration Testing | Red Team | Security Research
+### Cybersecurity Student | Web Application Security | Bug Bounty | Offensive Security
 
-I'm Mustafa Hamdy Abd Ell-Fattah, a **Computer Science — Cybersecurity student** passionate about offensive security, web security, Active Directory, malware analysis, security research, and security automation.
+I'm Mustafa Hamdy Abd Ell-Fattah, a Computer Science student specializing in Cybersecurity at Alexandria National University.
 
-I enjoy learning through **hands-on labs, CTFs, technical projects, vulnerability research, and security experimentation**.
+My main interest is **Web Application Security and Bug Bounty Hunting**, with a focus on understanding how web applications and APIs work, identifying security weaknesses, and documenting vulnerabilities through practical research.
 
-Currently focused on building strong practical skills in:
+I also study **Penetration Testing, Red Team operations, and Active Directory security** to build a broader understanding of offensive security.
 
-`Penetration Testing` · `Red Team` · `Web Security` · `Active Directory` · `Malware Analysis` · `Detection Engineering`
+I learn by building tools, working through security labs, solving CTF challenges, and documenting what I discover.
+
+**Current Focus:**
+
+`Web Application Security` · `Bug Bounty` · `API Security` · `Penetration Testing` · `Red Team` · `Active Directory`
 
 ---
 
@@ -49,10 +53,12 @@ Currently focused on building strong practical skills in:
 ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
-### 🌐 Web Development & Security
+### 🌐 Web Technologies & Application Security
 
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -61,17 +67,31 @@ Currently focused on building strong practical skills in:
 ![JSON](https://img.shields.io/badge/-JSON-000000?style=flat-square&logo=json&logoColor=white)
 ![YAML](https://img.shields.io/badge/-YAML-CB171E?style=flat-square)
 
-**Web Security:**
+**Web Security Fundamentals:**
 
-`OWASP Top 10` · `SQL Injection` · `XSS` · `CSRF` · `IDOR` · `SSRF` · `XXE`
+`HTTP/HTTPS` · `Requests & Responses` · `Cookies & Sessions`
 
-`JWT Security` · `API Security` · `Authentication` · `Authorization`
+`OWASP Top 10` · `Authentication` · `Authorization` · `Access Control`
 
-`Business Logic Vulnerabilities` · `Race Conditions`
+`SQL Injection` · `Cross-Site Scripting (XSS)` · `CSRF` · `IDOR`
+
+`SSRF` · `XXE` · `JWT Security` · `File Upload Vulnerabilities`
+
+`Business Logic Vulnerabilities` · `Race Conditions` · `API Security`
+
+**Advanced Topics — Learning & Lab Practice:**
+
+`CORS` · `Content Security Policy (CSP)` · `OAuth 2.0` · `OpenID Connect`
+
+`GraphQL Security` · `WebSocket Security` · `HTTP Request Smuggling`
+
+`Web Cache Poisoning` · `Prototype Pollution` · `Insecure Deserialization`
+
+`API Testing` · `Vulnerability Chaining` · `Access Control Testing`
 
 ---
 
-### 🔴 Offensive Security
+### 🔴 Offensive Security & Penetration Testing
 
 ![Nmap](https://img.shields.io/badge/-Nmap-4682B4?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
@@ -84,207 +104,113 @@ Currently focused on building strong practical skills in:
 ![Evil-WinRM](https://img.shields.io/badge/-Evil--WinRM-0078D4?style=flat-square)
 ![BloodHound](https://img.shields.io/badge/-BloodHound-E44D26?style=flat-square)
 
-`Reconnaissance`
+**Areas of Study:**
 
-`Enumeration`
+`Reconnaissance` · `Asset Discovery` · `Enumeration`
 
-`Network Pentesting`
+`Web Application Testing` · `Network Pentesting`
 
-`Web Pentesting`
+`Vulnerability Assessment` · `Exploitation Fundamentals`
 
-`Vulnerability Analysis`
+`Privilege Escalation` · `Pivoting & Tunneling`
 
-`Exploitation Fundamentals`
-
-`Privilege Escalation`
-
-`Pivoting & Tunneling`
-
-`Post-Exploitation`
+`Post-Exploitation` · `Security Assessment & Reporting`
 
 ---
 
-### 🏢 Active Directory
+### 🏢 Active Directory & Windows Security
 
-`LDAP` · `Kerberos` · `NTLM`
+`Active Directory Fundamentals` · `LDAP` · `Kerberos` · `NTLM`
 
-`Users & Groups` · `GPO` · `Domain Controllers`
+`Users & Groups` · `Group Policy (GPO)` · `Domain Controllers`
 
-`BloodHound` · `AD Enumeration`
+`Domain Enumeration` · `BloodHound` · `Attack Path Analysis`
 
-`Kerberoasting` · `AS-REP Roasting`
+`Kerberoasting` · `AS-REP Roasting` · `Pass-the-Hash Concepts`
 
-`Pass-the-Hash Concepts`
-
----
-
-### 🦠 Malware Analysis & Reverse Engineering
-
-`Static Analysis`
-
-`Dynamic Analysis`
-
-`PE File Analysis`
-
-`Strings / Imports / Headers`
-
-`Behavior Analysis`
-
-`API Monitoring`
-
-`IOC Extraction`
-
-`x86 / x64 Assembly Fundamentals`
-
-`Reverse Engineering Fundamentals`
+`ACL Abuse` · `Delegation Concepts` · `Lateral Movement`
 
 ---
 
-### 🛡️ Detection & Threat Hunting
-
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Sysmon](https://img.shields.io/badge/-Sysmon-0078D4?style=flat-square)
-![YARA](https://img.shields.io/badge/-YARA-111111?style=flat-square)
-![Sigma](https://img.shields.io/badge/-Sigma-5B5EA6?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/-MITRE%20ATT%26CK-EF3B2D?style=flat-square)
-
-`Windows Event Logs`
-
-`Sysmon`
-
-`IOC Analysis`
-
-`Threat Hunting`
-
-`YARA`
-
-`Sigma`
-
-`Detection Engineering`
-
-`SIEM Concepts`
-
-`PCAP Analysis`
-
----
-
-## 🧰 Operating Systems
+## 🧰 Operating Systems & Environments
 
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![Windows](https://img.shields.io/badge/-Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 
-`Linux Administration`
+`Linux Command Line` · `File Permissions` · `Processes & Services`
 
-`Windows Security Fundamentals`
+`Windows Administration` · `PowerShell`
 
-`Processes & Threads`
+`Operating System Fundamentals` · `Access Control`
 
-`Services`
-
-`File Permissions`
-
-`Access Control`
-
-`Linux Privilege Escalation Concepts`
-
-`PowerShell & Windows Administration`
+`Linux & Windows Privilege Escalation Concepts`
 
 ---
 
-## 🚀 Security Projects
+## 🚀 Security Projects & Practical Work
+
+I use personal projects and controlled lab environments to turn security concepts into practical skills.
 
 ### 🐍 Python Security Toolkit
 
-Developing Python-based security utilities including:
+Building Python utilities to support security testing and automation:
 
 - Port Scanner
 - Network Scanner
 - DNS Enumeration Tool
+- HTTP Request Testing Utilities
 - Log Analyzer
-- IOC Extractor
 - Automated Reconnaissance Components
 
----
+### 🌐 Web Application & API Security Lab
 
-### 🌐 Web Security Research Lab
+Practicing web vulnerability discovery and application security testing in controlled environments.
 
-A controlled environment for practicing web vulnerability discovery and security research.
-
-Focus areas include:
+Focus areas:
 
 `Reconnaissance` · `Endpoint Discovery` · `Authentication`
 
-`Authorization` · `Injection` · `API Security`
+`Authorization` · `Access Control` · `Injection Vulnerabilities`
 
-`Business Logic` · `Vulnerability Reporting`
+`API Security` · `Business Logic Testing` · `Vulnerability Chaining`
 
----
+`Technical Documentation` · `Responsible Disclosure`
+
+### 🔎 Bug Bounty & Vulnerability Research
+
+Developing a structured workflow for authorized security research:
+
+- Target scope review and reconnaissance
+- Subdomain and asset discovery
+- Endpoint and parameter analysis
+- Authentication and authorization testing
+- Manual vulnerability verification
+- Impact assessment and proof-of-concept development
+- Clear and reproducible vulnerability reports
 
 ### 🏢 Active Directory Security Lab
 
-Building an isolated Active Directory environment to study:
+Building isolated Windows domain environments to study:
 
-`Domain Enumeration`
+`Domain Enumeration` · `Kerberos`
 
-`Kerberos Attacks`
+`Credential Security` · `Privilege Escalation`
 
-`Credential Access`
+`Attack Path Analysis` · `Lateral Movement`
 
-`Privilege Escalation`
+`Active Directory Misconfigurations`
 
-`Lateral Movement`
+### ⚙️ Security Automation
 
-`Attack Path Analysis`
+Using Python, Bash, and PowerShell to automate repetitive security tasks:
 
-`Security Detection`
+`Reconnaissance` · `Data Processing`
 
----
+`HTTP & API Testing` · `Log Analysis`
 
-### 🦠 Malware Analysis Lab
-
-Developing a controlled malware-analysis workflow covering:
-
-`PE Analysis`
-
-`Static Analysis`
-
-`Dynamic Analysis`
-
-`API Monitoring`
-
-`IOC Extraction`
-
-`MITRE ATT&CK Mapping`
-
-`Technical Reporting`
-
----
-
-### 🛡️ Detection Engineering Lab
-
-Building a Windows security monitoring environment using:
-
-`Sysmon` · `Windows Event Logs` · `YARA` · `Sigma` · `SIEM Concepts`
-
-The goal is to investigate attack activity and develop practical detection rules.
-
----
-
-### ⚙️ Security Automation Projects
-
-Developing automation scripts for:
-
-`Reconnaissance`
-
-`Vulnerability Analysis`
-
-`Log Processing`
-
-`IOC Extraction`
-
-`Security Workflow Automation`
+`Enumeration Workflows` · `Report Preparation`
 
 ---
 
@@ -295,10 +221,10 @@ Developing automation scripts for:
 ![PortSwigger](https://img.shields.io/badge/-PortSwigger-FF6633?style=flat-square)
 ![OverTheWire](https://img.shields.io/badge/-OverTheWire-111111?style=flat-square)
 
-- TryHackMe Cybersecurity Learning Paths & Practical Labs
-- Hack The Box Machines & Active Directory Labs
-- PortSwigger Web Security Academy
-- OverTheWire Linux Security Challenges
+- PortSwigger Web Security Academy — Web vulnerability labs
+- TryHackMe — Cybersecurity learning paths and practical exercises
+- Hack The Box — Penetration testing and Active Directory labs
+- OverTheWire — Linux and command-line security challenges
 
 ---
 
@@ -306,29 +232,23 @@ Developing automation scripts for:
 
 **Bachelor of Computer Science — Cybersecurity**
 
-**Alexandria National University**
+**Alexandria National University, Egypt**
 
 Expected Graduation: **June 2028**
 
-**GPA: 3.2 / 4.0**
+GPA: **2.9 / 4.0**
 
 ### Relevant Coursework
 
-`Cryptography`
+`Introduction to Cybersecurity` · `Information Security`
 
-`Computer Networks`
+`Network Security` · `Cryptography` · `Operating System Security`
 
-`Introduction to Cybersecurity`
+`Distributed Systems Security` · `Database Systems & MySQL`
 
-`Number Theory`
+`Data Structures` · `Number Theory` · `Probability & Statistics`
 
-`Data Mining`
-
-`Probability & Statistics`
-
-`Web Development`
-
-`JavaScript`
+`Internet of Things (IoT)` · `Human Security`
 
 ---
 
@@ -388,29 +308,29 @@ Currently preparing for:
 
 **Arabic:** Native
 
-**English:** Professional Working Proficiency
+**English:** Working Proficiency
 
 ---
 
 ## 🤝 Open To
 
-I'm interested in connecting with people working on:
+I'm interested in connecting with people working in:
 
-`Cybersecurity`
+`Web Application Security`
+
+`Bug Bounty Hunting`
 
 `Penetration Testing`
 
-`Red Team`
+`Red Team Operations`
 
-`Web Security`
+`Active Directory Security`
 
-`Active Directory`
-
-`Malware Analysis`
+`API Security`
 
 `Security Research`
 
-`CTFs`
+`CTFs & Practical Labs`
 
 `Security Automation`
 
@@ -426,7 +346,7 @@ I'm interested in connecting with people working on:
 
 **LinkedIn:** https://www.linkedin.com/in/mustafa-hamdy-sakr-15361b388/
 
-**Portfolio:** https://mustafa.h.sakr.profille.com
+**Portfolio:** https://mustafa-h-sakr.github.io/portfolio/
 
 **WhatsApp:** https://wa.me/201080318492
 
@@ -434,7 +354,7 @@ I'm interested in connecting with people working on:
 
 <div align="center">
 
-### `> Learn. Build. Break. Analyze. Secure.`
+### `> Learn. Build. Test. Discover. Secure.`
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mustafa-h-sakr&label=Profile%20Views&color=007ACC&style=flat-square)
 
